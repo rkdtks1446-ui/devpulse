@@ -20,9 +20,9 @@ jobs:
   collect-and-report:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '20'
           cache: 'npm'
@@ -34,7 +34,7 @@ jobs:
           cat experiments/weekly-report.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post or Update Weekly Experiment Report Issue
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('fs');
@@ -57,7 +57,7 @@ jobs:
             }
 
       - name: Upload Experiment Data & Report Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: stage13-experiment-report-and-data
           path: experiments/
