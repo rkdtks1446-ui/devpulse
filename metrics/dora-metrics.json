@@ -1,9 +1,9 @@
 {
   "repository": "rkdtks1446-ui/devpulse",
-  "collectedAt": "2026-11-12T06:51:53.056Z",
+  "collectedAt": "2026-12-14T13:43:23.716Z",
   "metrics": {
-    "deploymentFrequencyPerMonth": 4,
-    "leadTimeHours": 8.5,
+    "deploymentFrequencyPerMonth": 19,
+    "leadTimeHours": 0.03,
     "changeFailureRatePercent": 5,
     "mttrHours": 2.5
   }
